@@ -1,0 +1,105 @@
+{
+  "analysis_name": "TRACE-HR sale-price-discrepancy prioritization evaluation",
+  "run_timestamp_utc": "2026-12-11T21:26:16.136446+00:00",
+  "python": "3.14.6",
+  "pandas": "3.1.2",
+  "numpy": "2.4.6",
+  "scikit_learn": "1.9.0",
+  "inputs": [
+    {
+      "dataset": "Assessor_Assessed_Values_uzyt-m557_2016-2020_residential_20261211.csv",
+      "classification": "current API snapshot substitute",
+      "rows": 5448519,
+      "bytes": 803133728,
+      "sha256": "3e284cad108923d6f633f3026f9ff6adbb92b6c3f78a86654306bd53f2f4fa48"
+    },
+    {
+      "dataset": "wvhk-k5uv_parcel_sales_current.csv",
+      "classification": "verified earlier sales snapshot, not Dec. 10 snapshot",
+      "rows": 2716366,
+      "bytes": 472364913,
+      "sha256": "dd7bb2d58b9c833c8954ca0424a542cb136044db9820c07aa28c49a02c0fe313"
+    },
+    {
+      "dataset": "uqb9_2019_residential_stage_records.csv",
+      "classification": "official historical reconstruction",
+      "rows": 293584,
+      "sha256": "76cb8216e413be79092f59d194efad73c603a73c6a56d0f46d9995ec400441ee"
+    },
+    {
+      "dataset": "sypz-gxn2_covid_adjustment.csv",
+      "classification": "official historical reconstruction",
+      "rows": 1107554,
+      "sha256": "60fa4b8f078212aeefaa96b0306178d8edd6587aaabf895f8a3d097d4e039f7e"
+    }
+  ],
+  "data_quality": {
+    "assessments": {
+      "rows_by_year": {
+        "2016": 1089205,
+        "2017": 1089448,
+        "2018": 1089697,
+        "2019": 1090000,
+        "2020": 1090169
+      },
+      "duplicate_pin_year": 0,
+      "township_codes": 38,
+      "missing_by_field": {
+        "pin": 0,
+        "year": 0,
+        "class": 0,
+        "township_code": 4,
+        "township_name": 4,
+        "nbhd": 0,
+        "mailed": 0,
+        "certified": 0,
+        "board": 4
+      }
+    },
+    "sales_filter_flow": {
+      "all_rows": 2716366,
+      "date_in_2017_2020": 510182,
+      "residential_class": 289184,
+      "warranty_or_trustee": 181149,
+      "single_parcel": 168969,
+      "not_repeat_sale": 168633,
+      "at_least_10000": 164588,
+      "not_deed_filtered": 164588,
+      "not_land_only": 164118
+    },
+    "sales_source_year_date_year_mismatches": 0,
+    "latest_filtered_sale_rows_by_year": {
+      "2017": 38622,
+      "2018": 40043,
+      "2019": 39510,
+      "2020": 43246
+    }
+  },
+  "design": {
+    "target_years": [
+      2019,
+      2020
+    ],
+    "feature_information_cutoff": "fields from y-1 and earlier only",
+    "full_eligible_population_ranked": true,
+    "budgets": [
+      5,
+      15,
+      25
+    ],
+    "random_draws": 500,
+    "seed": 3102026,
+    "tie_break": "stable SHA-256 of seed/year/PIN; PIN not exported",
+    "expected_error_model": "Ridge(alpha=1.0), median imputation and standardization fit only on y-1 sale-matched parcels outside held township; y-1 model trains the y test, so temporal and township holdout."
+  },
+  "limitations": [
+    "Sale-price discrepancy is a proxy, not a confirmed assessment error or human-review benefit.",
+    "Filtered transaction availability is selective; performance metrics condition on matched sales and coverage is reported.",
+    "The assessed-values API snapshot was modified in 2026 and annual row counts differ from Phase 1; records are not the original historical snapshots.",
+    "Earlier verified sales snapshot is not the requested Dec. 10, 2026 export.",
+    "Reviewer assignment, review time, substantiation, conformal intervals, and independent ensemble predictions are unavailable.",
+    "Model scores support proxy prioritization only; no operational queue is exported.",
+    "2021-2026 stage analyses, Census ACS joins, and permit analysis are not included because complete validated inputs are unavailable."
+  ],
+  "output_scope": "Aggregated research outputs only; no PIN-level results or parcel queue exported."
+}

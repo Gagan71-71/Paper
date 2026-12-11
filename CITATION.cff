@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the TRACE-HR manuscript and identify the release version used."
+title: "TRACE-HR: Cook County Desk-Review Prioritization Research"
+version: 1.0.0
+date-released: 2026-12-11
+type: software
+license: "NOASSERTION"

@@ -1,0 +1,13 @@
+claim_id,claim,evidence_file,status,interpretation_limit
+C1,2019 assessed-value proxy MAE and COD/PRD/PRB among eligible sales,sale_proxy_accuracy_by_stage.csv,Proxy-supported,Current API and filtered sale subset only
+C2,2020 assessed-value proxy MAE and COD/PRD/PRB among eligible sales,sale_proxy_accuracy_by_stage.csv,Proxy-supported,Current API and filtered sale subset only
+C3,2019 reconstructed pipeline-to-first-pass contrast has 11425 pairs and mean discrepancy reduction 2961,reconstructed_stage_comparisons.csv,Descriptive only,Reconstruction and current API; observational; not desk-review treatment
+C4,2020 reconstructed pipeline-to-formula-adjusted contrast worsens MAE by 9900,reconstructed_stage_comparisons.csv,Descriptive only,Formula change; not desk-review effect
+C5,96 allocation results cover 2 years x 3 budgets x 2 scenarios x 8 strategy rows,allocation_benchmarks.csv,Reproduced,Reproduced from documented current/reconstructed inputs; proxy endpoint only
+C6,Prior neighborhood-gap ranking enriches 2019 and 2020 5% countywide high-gap proxy subset,allocation_benchmarks.csv,Proxy-supported,Selected sale coverage under 3.3%; strategy order is not universal
+C7,Expected gap model uses prior-year training and township-excluded folds,run_metadata.json and run_analysis.py,Verified,Internal two-year Cook County design only
+C8,Random strategy metrics use 500 reproducible full-population draws,allocation_benchmarks.csv and run_metadata.json,Reproduced,Draw quantiles characterize allocation simulation
+C9,Desk review improves true assessment accuracy,No independent adjudicated treatment outcome,Unverified,No causal or confirmed-error claim made
+C10,Conformal intervals, ensemble disagreement, reviewer effort, substantiation, and value of review were evaluated,No executed outputs,Blocked,Required calibration or review data unavailable
+C11,Original Phase 1 estimates were reproduced,Phase 1 exact-source gate and preserved output audit,Blocked,7 of 12 exact sources remain unavailable; new inputs differ in version
+C12,Tract demographic equity or geometry-based spatial clustering was measured,No validated ACS/spatial output,Blocked,No executed join or spatial weights/diagnostics

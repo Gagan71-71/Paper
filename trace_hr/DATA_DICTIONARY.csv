@@ -1,0 +1,19 @@
+field,definition,unit_or_encoding,source_or_derivation,availability_and_caveat
+pin,14-character parcel identifier,string with leading zeros,source record,internal only; excluded from released aggregate outputs
+year,tax or sale year,calendar year,source record,assessment 2016-2020; sale date 2017-2020
+class,property class,zero-padded code,source record,residential class filter documented in script
+township_code,assessment township,string code,source record,4 missing in assessed extract
+township_name,assessment township name,string,source record,used for bootstrap groups
+mailed,mailed assessed value,dollars after source scaling,assessed values current API snapshot,not an original historical snapshot
+certified,certified assessed value,dollars after source scaling,assessed values current API snapshot,stage only; not evidence of desk review
+total_board,Board of Review assessed value,dollars after source scaling,assessed values current API snapshot,4 missing in extract
+sale_price,filtered sale price,dollars,verified earlier sales snapshot,selective proxy label; filters in run_analysis.py
+sale_gap,absolute assessed minus sale value,dollars,derived,proxy discrepancy rather than adjudicated error
+prior_value_change_pct,preceding-year value movement,percent-like feature,derived from lagged records,decision-time lagged feature
+prior_sale_error_pct,prior parcel sale discrepancy,percent-like feature,derived,available only when eligible prior sale exists
+prior_neighborhood_error_pct,prior neighborhood gap summary,percent-like feature,derived,lagged summary
+inverse_comparable_density,inverse prior comparable-sale support,rank feature,derived,no geometry-based spatial weights
+prior_stage_disagreement_pct,preceding-stage disagreement,percent-like feature,derived,not proof of review
+equal_percentile_combined_risk,mean/combination of component percentile ranks,unitless score,derived,transparent equal percentile approach; not learned weights
+expected_sale_gap_score,Ridge prediction of sale-discrepancy proxy,dollars,derived using prior-year training and township-excluded folds,not expected human benefit
+high_proxy,indicator for discrepancy above prior-year 90th percentile,binary,derived outcome,proxy label only; conditional on eligible sales
