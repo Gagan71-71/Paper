@@ -18,6 +18,7 @@ The demonstrated strategies rank the full eligible residential population for 20
 - `trace_hr/DATA_DICTIONARY.csv`: analytic field descriptions.
 - `CITATION_VERIFICATION.csv`: audited bibliography records and verification scope.
 - `publication_readiness/`: source gate, audit, evidence matrix, validation report, and reproduction guide.
+- `AUTHORSHIP_AND_AI_USE.md`: author-contribution statement and repository attribution-audit record.
 
 No parcel-level queue or restricted raw data is included. Source files are stored separately. Do not place them in the release package.
 
@@ -28,11 +29,11 @@ Use Python 3.11+ with the dependencies in `requirements.txt`. Provide four read-
 ```sh
 MPLCONFIGDIR=/tmp/cook_county_mplconfig python -m pip install -r requirements.txt
 python -m unittest trace_hr.test_run_analysis -v
-python trace_hr/run_analysis.py \
-  --assessed /path/to/Assessor_Assessed_Values_uzyt-m557_2016-2020_residential_20261211.csv \
-  --sales /path/to/wvhk-k5uv_parcel_sales_current.csv \
-  --project-root . \
-  --output-dir trace_hr/results \
+python trace_hr/run_analysis.py \\
+  --assessed /path/to/Assessor_Assessed_Values_uzyt-m557_2016-2020_residential_20261211.csv \\
+  --sales /path/to/wvhk-k5uv_parcel_sales_current.csv \\
+  --project-root . \\
+  --output-dir trace_hr/results \\
   --draws 500 --seed 3102026
 ```
 
