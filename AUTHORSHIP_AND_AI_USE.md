@@ -3,20 +3,24 @@
 **Updated:** 17 December 2026  
 **Repository:** `Gagan71-71/Paper`
 
-## Author contribution
+## Research contribution
 
-The author originated the research questions and ideas, set the study objectives, developed the methodology and analysis plan, and determined what needed to be tested. The validation questions, research checks, comparison criteria, and interpretation of the results were the author's work. The author made the research decisions and is responsible for the conclusions and final manuscript.
+The author originated the research questions and ideas, set the objectives and direction, and determined the hypotheses and research questions to investigate. The author designed the validation approach: the checks to run, comparison criteria, measures to report, and the questions that the results needed to answer. The author reviewed the findings and made the research decisions. These intellectual and evaluative contributions should not be attributed to a coding assistant.
 
-## AI assistance
+## AI assistance and writing history
 
-Claude (Anthropic) was used as a coding assistant to implement parts of the analysis and to translate the author's specified methods and validation requirements into executable code and software tests. The use of Claude to write or run code does not mean that it originated the research ideas, devised the validation questions or criteria, or independently established the validity of the findings.
+Claude (Anthropic) was used to implement analysis code and supporting scripts at the author's direction. It also helped execute and troubleshoot automated software checks. The research questions, validation plan, acceptance criteria, and interpretation of whether the evidence answered those questions were specified and owned by the author. Writing or running a test is not the same as deciding what research question the test addresses or independently validating the underlying scientific claim.
 
-The reproduction package supplied for review is a proposed new implementation based on the manuscript's described methods and the existing v1.0.0 code; it has not yet been committed to this branch. Its automated tests have not been fully verified in the repository environment, and it has not reproduced the seven-year results using the real county and Census inputs. Code execution, software tests, and research validation are distinct activities; passing software tests alone is not evidence that the paper's empirical claims have been reproduced.
+The project records also show that Claude drafted and edited text in the v2 and v3 manuscripts and prepared some technical and submission-support documents. The v4 manuscript follows the same section structure and argument and was reworded from v3, but the available records do not establish who performed each part of that rewriting. The origin of the v1 manuscript prose is not established by the records reviewed. It would therefore be inaccurate to make a blanket statement that AI was used for coding only, or to state that every manuscript version was written entirely by the author.
 
-No AI system made the author's research decisions or interpreted the findings on the author's behalf. The author is responsible for checking the code, validating the results, and approving all submitted material. Any venue-specific disclosure should identify Claude and describe this coding assistance in the format the venue requires.
+This record separates confirmed author-led research work from documented AI assistance. Before submission, the author should confirm the precise writing contribution for each submitted version and use the disclosure required by the venue. The target conference's stated human-authorship requirement must be clarified with the organizers; this repository record does not determine eligibility.
 
-## Scope and limitations of this record
+## Responsibility
 
-This statement describes the division of intellectual and implementation work. It is not a claim that every file or binary artifact in the repository has been forensically inspected. The v4 manuscript, its source figures, the original v2/v3 rebuild folders, and embedded metadata in existing DOCX/PDF files still require the checks listed in the 17 December 2026 TRACE-HR audit.
+The author is responsible for the research direction, validation design, interpretation, final manuscript, and decision to submit. AI-generated code and text must be reviewed and accepted by the author. Automated test success alone does not establish that empirical findings have been independently reproduced.
 
-Historical Git commits are preserved. This update corrects the current attribution record without rewriting the earlier history.
+## Scope of repository checks
+
+This record does not claim that every file or binary artifact has been forensically inspected. The 17 December 2026 audit identified unresolved checks for the v4 LaTeX source, original v2/v3 rebuild folders, figures, real-data reproduction, cited-paper verification, and embedded metadata in existing DOCX/PDF files. The v1 Markdown corrections do not automatically update the DOCX or PDF.
+
+Historical Git commits are preserved. This record corrects the current account of contributions without rewriting earlier history.
