@@ -39,7 +39,7 @@ python trace_hr/run_analysis.py \
 
 The historical reconstructions are resolved under `publication_readiness/recovered_sources/socrata_exports/` by the script. To run from another checkout, place those two files at those paths or adapt the documented input paths without changing source bytes. Check the resulting `run_metadata.json`, tables, and SHA manifest against the release records.
 
-To reproduce the later seven-year (2019–2025) analysis, see [`reproduction/README.md`](reproduction/README.md). That package is a new implementation, not the original v2/v3 analysis code, and its real-data reproduction remains pending.
+A proposed reproduction package for the later seven-year (2019–2025) analysis is still under review and is not yet part of this branch. It must not be described as an independent reproduction until it has passed the software checks and been run against the real county and Census inputs.
 
 ## Evidence boundaries
 
