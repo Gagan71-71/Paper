@@ -39,6 +39,8 @@ python trace_hr/run_analysis.py \\
 
 The historical reconstructions are resolved under `publication_readiness/recovered_sources/socrata_exports/` by the script. To run from another checkout, place those two files at those paths or adapt the documented input paths without changing source bytes. Check the resulting `run_metadata.json`, tables, and SHA manifest against the release records.
 
+To reproduce the later seven-year (2019–2025) analysis, see [`reproduction/README.md`](reproduction/README.md). That package is a new implementation, not the original v2/v3 analysis code, and its real-data reproduction remains pending.
+
 ## Evidence boundaries
 
 The exact Phase 1 source gate remains incomplete. The new API snapshot's annual counts differ materially from the missing Phase 1 extract. The earlier verified sales export is not the requested 2026-12-10 snapshot. Historical cohorts are official reconstructions, not byte-equivalent originals. Accordingly, old Phase 1 aggregate results are not described as reproduced. New stage comparisons are observational; allocation metrics are conditional proxy results; model holdout is internal to the two-year Cook County demonstration. No reviewer-time, substantiation, conformal calibration, independent ensemble, ACS equity join, or geometry-based local spatial autocorrelation results are supplied.
