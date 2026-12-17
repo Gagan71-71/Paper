@@ -485,7 +485,7 @@ def run_benchmarks(frames: dict[int, pd.DataFrame], draws: int, seed: int, outdi
     for year in TARGET_YEARS:
         frame = add_ranking_scores(frames[year]).reset_index(drop=True)
         frame["__tie_key"] = [stable_tie_key(year, pin, seed) for pin in frame.pin.astype(str)]
-        frame["value_tier"] = pd.qcut(frame.mailed, 4, labels=["Q1 lowest prior value", "Q2", "Q3", "Q4 highest prior value"], duplicates="drop")
+        frame["value_tier"] = pd.qcut(frame.mailed, 4, labels=["Q1 lowest current-year mailed value", "Q2", "Q3", "Q4 highest current-year mailed value"], duplicates="drop")
         population_by_tier = frame.value_tier.value_counts(dropna=False)
         train = frames[year - 1]
         threshold = float(train.sale_abs_error_pct.dropna().quantile(.90))
