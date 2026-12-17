@@ -10,7 +10,7 @@ The demonstrated strategies rank the full eligible residential population for 20
 
 ## Repository contents
 
-- `manuscript/`: submission Markdown, DOCX, PDF, and blinded copies.
+- `manuscript/`: manuscript source and generated submission files. **The DOCX/PDF copies have not yet been regenerated after the 17 December Markdown corrections and must not be submitted as current versions.**
 - `trace_hr/run_analysis.py`: reproducible end-to-end analysis.
 - `trace_hr/test_run_analysis.py`: allocation invariants and deterministic behavior tests.
 - `trace_hr/results/`: aggregate tables, charts, metadata, and output hashes.
@@ -39,7 +39,11 @@ python trace_hr/run_analysis.py \
 
 The historical reconstructions are resolved under `publication_readiness/recovered_sources/socrata_exports/` by the script. To run from another checkout, place those two files at those paths or adapt the documented input paths without changing source bytes. Check the resulting `run_metadata.json`, tables, and SHA manifest against the release records.
 
-A proposed reproduction package for the later seven-year (2019–2025) analysis is still under review and is not yet part of this branch. It must not be described as an independent reproduction until it has passed the software checks and been run against the real county and Census inputs.
+The proposed seven-year (2019–2025) reproduction package supplied for review is not yet part of this branch. Its synthetic demo and acquisition tests run, but the complete suite requires the repository's v1 source and it has not been run against the real county and Census inputs. Do not describe it as an independent reproduction.
+
+## Authorship and use
+
+The author originated the research questions and owned the validation design, checks, comparison criteria, and interpretation. Claude was used for code implementation and automated checks. The project history also records Claude drafting text in v2/v3 and technical support documents; the v4 rewriting history and v1 prose origin are not fully established. See [`AUTHORSHIP_AND_AI_USE.md`](AUTHORSHIP_AND_AI_USE.md) before using any manuscript version for submission.
 
 ## Evidence boundaries
 
