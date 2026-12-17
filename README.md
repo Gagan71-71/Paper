@@ -29,11 +29,11 @@ Use Python 3.11+ with the dependencies in `requirements.txt`. Provide four read-
 ```sh
 MPLCONFIGDIR=/tmp/cook_county_mplconfig python -m pip install -r requirements.txt
 python -m unittest trace_hr.test_run_analysis -v
-python trace_hr/run_analysis.py \\
-  --assessed /path/to/Assessor_Assessed_Values_uzyt-m557_2016-2020_residential_20261211.csv \\
-  --sales /path/to/wvhk-k5uv_parcel_sales_current.csv \\
-  --project-root . \\
-  --output-dir trace_hr/results \\
+python trace_hr/run_analysis.py \
+  --assessed /path/to/Assessor_Assessed_Values_uzyt-m557_2016-2020_residential_20261211.csv \
+  --sales /path/to/wvhk-k5uv_parcel_sales_current.csv \
+  --project-root . \
+  --output-dir trace_hr/results \
   --draws 500 --seed 3102026
 ```
 
