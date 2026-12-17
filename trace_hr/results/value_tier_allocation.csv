@@ -1,337 +1,337 @@
 year,budget_pct,budget_scenario,strategy,value_tier,population_n,selected_n,population_share_pct,selected_share_pct,selected_sale_match_n
 2019,5.0,countywide,Prior value change,Q2,272513,6279,25.00119266055046,11.521100917431193,233
-2019,5.0,countywide,Prior value change,Q1 lowest prior value,272509,8936,25.000825688073395,16.396330275229356,308
+2019,5.0,countywide,Prior value change,Q1 lowest current-year mailed value,272509,8936,25.000825688073395,16.396330275229356,308
 2019,5.0,countywide,Prior value change,Q3,272494,9071,24.999449541284402,16.644036697247707,327
-2019,5.0,countywide,Prior value change,Q4 highest prior value,272484,30214,24.998532110091745,55.43853211009174,1111
+2019,5.0,countywide,Prior value change,Q4 highest current-year mailed value,272484,30214,24.998532110091745,55.43853211009174,1111
 2019,5.0,countywide,Prior parcel sale gap,Q2,272513,13853,25.00119266055046,25.418348623853213,649
-2019,5.0,countywide,Prior parcel sale gap,Q1 lowest prior value,272509,11340,25.000825688073395,20.807339449541285,575
+2019,5.0,countywide,Prior parcel sale gap,Q1 lowest current-year mailed value,272509,11340,25.000825688073395,20.807339449541285,575
 2019,5.0,countywide,Prior parcel sale gap,Q3,272494,14191,24.999449541284402,26.038532110091744,560
-2019,5.0,countywide,Prior parcel sale gap,Q4 highest prior value,272484,15116,24.998532110091745,27.735779816513762,473
+2019,5.0,countywide,Prior parcel sale gap,Q4 highest current-year mailed value,272484,15116,24.998532110091745,27.735779816513762,473
 2019,5.0,countywide,Prior neighborhood sale gap,Q2,272513,10724,25.00119266055046,19.677064220183485,474
-2019,5.0,countywide,Prior neighborhood sale gap,Q1 lowest prior value,272509,41683,25.000825688073395,76.48256880733945,952
+2019,5.0,countywide,Prior neighborhood sale gap,Q1 lowest current-year mailed value,272509,41683,25.000825688073395,76.48256880733945,952
 2019,5.0,countywide,Prior neighborhood sale gap,Q3,272494,1425,24.999449541284402,2.614678899082569,76
-2019,5.0,countywide,Prior neighborhood sale gap,Q4 highest prior value,272484,668,24.998532110091745,1.2256880733944955,34
+2019,5.0,countywide,Prior neighborhood sale gap,Q4 highest current-year mailed value,272484,668,24.998532110091745,1.2256880733944955,34
 2019,5.0,countywide,Low comparable-sale support,Q2,272513,6272,25.00119266055046,11.508256880733946,205
-2019,5.0,countywide,Low comparable-sale support,Q1 lowest prior value,272509,35589,25.000825688073395,65.30091743119266,585
+2019,5.0,countywide,Low comparable-sale support,Q1 lowest current-year mailed value,272509,35589,25.000825688073395,65.30091743119266,585
 2019,5.0,countywide,Low comparable-sale support,Q3,272494,4791,24.999449541284402,8.790825688073394,164
-2019,5.0,countywide,Low comparable-sale support,Q4 highest prior value,272484,7848,24.998532110091745,14.4,279
+2019,5.0,countywide,Low comparable-sale support,Q4 highest current-year mailed value,272484,7848,24.998532110091745,14.4,279
 2019,5.0,countywide,Prior stage disagreement,Q2,272513,8165,25.00119266055046,14.98165137614679,292
-2019,5.0,countywide,Prior stage disagreement,Q1 lowest prior value,272509,6121,25.000825688073395,11.231192660550459,188
+2019,5.0,countywide,Prior stage disagreement,Q1 lowest current-year mailed value,272509,6121,25.000825688073395,11.231192660550459,188
 2019,5.0,countywide,Prior stage disagreement,Q3,272494,14188,24.999449541284402,26.03302752293578,473
-2019,5.0,countywide,Prior stage disagreement,Q4 highest prior value,272484,26026,24.998532110091745,47.75412844036697,959
+2019,5.0,countywide,Prior stage disagreement,Q4 highest current-year mailed value,272484,26026,24.998532110091745,47.75412844036697,959
 2019,5.0,countywide,Combined lagged risk,Q2,272513,7058,25.00119266055046,12.95045871559633,294
-2019,5.0,countywide,Combined lagged risk,Q1 lowest prior value,272509,39938,25.000825688073395,73.28073394495412,1137
+2019,5.0,countywide,Combined lagged risk,Q1 lowest current-year mailed value,272509,39938,25.000825688073395,73.28073394495412,1137
 2019,5.0,countywide,Combined lagged risk,Q3,272494,3572,24.999449541284402,6.554128440366973,106
-2019,5.0,countywide,Combined lagged risk,Q4 highest prior value,272484,3932,24.998532110091745,7.2146788990825685,115
+2019,5.0,countywide,Combined lagged risk,Q4 highest current-year mailed value,272484,3932,24.998532110091745,7.2146788990825685,115
 2019,5.0,countywide,"Expected sale-gap model, temporal and township holdout",Q2,272513,8755,25.00119266055046,16.06422018348624,392
-2019,5.0,countywide,"Expected sale-gap model, temporal and township holdout",Q1 lowest prior value,272509,43722,25.000825688073395,80.22385321100917,1020
+2019,5.0,countywide,"Expected sale-gap model, temporal and township holdout",Q1 lowest current-year mailed value,272509,43722,25.000825688073395,80.22385321100917,1020
 2019,5.0,countywide,"Expected sale-gap model, temporal and township holdout",Q3,272494,1302,24.999449541284402,2.388990825688073,62
-2019,5.0,countywide,"Expected sale-gap model, temporal and township holdout",Q4 highest prior value,272484,721,24.998532110091745,1.3229357798165138,34
+2019,5.0,countywide,"Expected sale-gap model, temporal and township holdout",Q4 highest current-year mailed value,272484,721,24.998532110091745,1.3229357798165138,34
 2019,5.0,township_proportional,Prior value change,Q2,272513,9917,25.00119266055046,18.196330275229357,347
-2019,5.0,township_proportional,Prior value change,Q1 lowest prior value,272509,14322,25.000825688073395,26.278899082568806,446
+2019,5.0,township_proportional,Prior value change,Q1 lowest current-year mailed value,272509,14322,25.000825688073395,26.278899082568806,446
 2019,5.0,township_proportional,Prior value change,Q3,272494,11485,24.999449541284402,21.073394495412845,408
-2019,5.0,township_proportional,Prior value change,Q4 highest prior value,272484,18776,24.998532110091745,34.45137614678899,642
+2019,5.0,township_proportional,Prior value change,Q4 highest current-year mailed value,272484,18776,24.998532110091745,34.45137614678899,642
 2019,5.0,township_proportional,Prior parcel sale gap,Q2,272513,14030,25.00119266055046,25.743119266055047,653
-2019,5.0,township_proportional,Prior parcel sale gap,Q1 lowest prior value,272509,12397,25.000825688073395,22.74678899082569,598
+2019,5.0,township_proportional,Prior parcel sale gap,Q1 lowest current-year mailed value,272509,12397,25.000825688073395,22.74678899082569,598
 2019,5.0,township_proportional,Prior parcel sale gap,Q3,272494,13849,24.999449541284402,25.411009174311925,535
-2019,5.0,township_proportional,Prior parcel sale gap,Q4 highest prior value,272484,14224,24.998532110091745,26.09908256880734,430
+2019,5.0,township_proportional,Prior parcel sale gap,Q4 highest current-year mailed value,272484,14224,24.998532110091745,26.09908256880734,430
 2019,5.0,township_proportional,Prior neighborhood sale gap,Q2,272513,15383,25.00119266055046,28.225688073394494,616
-2019,5.0,township_proportional,Prior neighborhood sale gap,Q1 lowest prior value,272509,21207,25.000825688073395,38.91192660550459,510
+2019,5.0,township_proportional,Prior neighborhood sale gap,Q1 lowest current-year mailed value,272509,21207,25.000825688073395,38.91192660550459,510
 2019,5.0,township_proportional,Prior neighborhood sale gap,Q3,272494,8891,24.999449541284402,16.313761467889908,344
-2019,5.0,township_proportional,Prior neighborhood sale gap,Q4 highest prior value,272484,9019,24.998532110091745,16.54862385321101,364
+2019,5.0,township_proportional,Prior neighborhood sale gap,Q4 highest current-year mailed value,272484,9019,24.998532110091745,16.54862385321101,364
 2019,5.0,township_proportional,Low comparable-sale support,Q2,272513,10248,25.00119266055046,18.803669724770643,346
-2019,5.0,township_proportional,Low comparable-sale support,Q1 lowest prior value,272509,19208,25.000825688073395,35.24403669724771,384
+2019,5.0,township_proportional,Low comparable-sale support,Q1 lowest current-year mailed value,272509,19208,25.000825688073395,35.24403669724771,384
 2019,5.0,township_proportional,Low comparable-sale support,Q3,272494,10172,24.999449541284402,18.66422018348624,348
-2019,5.0,township_proportional,Low comparable-sale support,Q4 highest prior value,272484,14872,24.998532110091745,27.288073394495413,511
+2019,5.0,township_proportional,Low comparable-sale support,Q4 highest current-year mailed value,272484,14872,24.998532110091745,27.288073394495413,511
 2019,5.0,township_proportional,Prior stage disagreement,Q2,272513,11843,25.00119266055046,21.730275229357797,430
-2019,5.0,township_proportional,Prior stage disagreement,Q1 lowest prior value,272509,11378,25.000825688073395,20.877064220183485,329
+2019,5.0,township_proportional,Prior stage disagreement,Q1 lowest current-year mailed value,272509,11378,25.000825688073395,20.877064220183485,329
 2019,5.0,township_proportional,Prior stage disagreement,Q3,272494,13555,24.999449541284402,24.871559633027523,462
-2019,5.0,township_proportional,Prior stage disagreement,Q4 highest prior value,272484,17724,24.998532110091745,32.52110091743119,658
+2019,5.0,township_proportional,Prior stage disagreement,Q4 highest current-year mailed value,272484,17724,24.998532110091745,32.52110091743119,658
 2019,5.0,township_proportional,Combined lagged risk,Q2,272513,9663,25.00119266055046,17.730275229357797,344
-2019,5.0,township_proportional,Combined lagged risk,Q1 lowest prior value,272509,20216,25.000825688073395,37.09357798165138,546
+2019,5.0,township_proportional,Combined lagged risk,Q1 lowest current-year mailed value,272509,20216,25.000825688073395,37.09357798165138,546
 2019,5.0,township_proportional,Combined lagged risk,Q3,272494,10418,24.999449541284402,19.115596330275228,327
-2019,5.0,township_proportional,Combined lagged risk,Q4 highest prior value,272484,14203,24.998532110091745,26.060550458715596,487
+2019,5.0,township_proportional,Combined lagged risk,Q4 highest current-year mailed value,272484,14203,24.998532110091745,26.060550458715596,487
 2019,5.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q2,272513,11551,25.00119266055046,21.194495412844038,466
-2019,5.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q1 lowest prior value,272509,20862,25.000825688073395,38.278899082568806,508
+2019,5.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q1 lowest current-year mailed value,272509,20862,25.000825688073395,38.278899082568806,508
 2019,5.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q3,272494,9594,24.999449541284402,17.603669724770644,355
-2019,5.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q4 highest prior value,272484,12493,24.998532110091745,22.922935779816513,566
+2019,5.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q4 highest current-year mailed value,272484,12493,24.998532110091745,22.922935779816513,566
 2019,15.0,countywide,Prior value change,Q2,272513,28141,25.00119266055046,17.211620795107034,1017
-2019,15.0,countywide,Prior value change,Q1 lowest prior value,272509,39303,25.000825688073395,24.038532110091744,1170
+2019,15.0,countywide,Prior value change,Q1 lowest current-year mailed value,272509,39303,25.000825688073395,24.038532110091744,1170
 2019,15.0,countywide,Prior value change,Q3,272494,32648,24.999449541284402,19.968195718654435,1161
-2019,15.0,countywide,Prior value change,Q4 highest prior value,272484,63408,24.998532110091745,38.78165137614679,2467
+2019,15.0,countywide,Prior value change,Q4 highest current-year mailed value,272484,63408,24.998532110091745,38.78165137614679,2467
 2019,15.0,countywide,Prior parcel sale gap,Q2,272513,41085,25.00119266055046,25.128440366972477,1673
-2019,15.0,countywide,Prior parcel sale gap,Q1 lowest prior value,272509,38871,25.000825688073395,23.774311926605506,1328
+2019,15.0,countywide,Prior parcel sale gap,Q1 lowest current-year mailed value,272509,38871,25.000825688073395,23.774311926605506,1328
 2019,15.0,countywide,Prior parcel sale gap,Q3,272494,41292,24.999449541284402,25.255045871559634,1598
-2019,15.0,countywide,Prior parcel sale gap,Q4 highest prior value,272484,42252,24.998532110091745,25.842201834862387,1584
+2019,15.0,countywide,Prior parcel sale gap,Q4 highest current-year mailed value,272484,42252,24.998532110091745,25.842201834862387,1584
 2019,15.0,countywide,Prior neighborhood sale gap,Q2,272513,34987,25.00119266055046,21.398776758409785,1440
-2019,15.0,countywide,Prior neighborhood sale gap,Q1 lowest prior value,272509,117920,25.000825688073395,72.1223241590214,3374
+2019,15.0,countywide,Prior neighborhood sale gap,Q1 lowest current-year mailed value,272509,117920,25.000825688073395,72.1223241590214,3374
 2019,15.0,countywide,Prior neighborhood sale gap,Q3,272494,7262,24.999449541284402,4.441590214067278,292
-2019,15.0,countywide,Prior neighborhood sale gap,Q4 highest prior value,272484,3331,24.998532110091745,2.0373088685015293,159
+2019,15.0,countywide,Prior neighborhood sale gap,Q4 highest current-year mailed value,272484,3331,24.998532110091745,2.0373088685015293,159
 2019,15.0,countywide,Low comparable-sale support,Q2,272513,30034,25.00119266055046,18.369418960244648,867
-2019,15.0,countywide,Low comparable-sale support,Q1 lowest prior value,272509,106411,25.000825688073395,65.08318042813455,2394
+2019,15.0,countywide,Low comparable-sale support,Q1 lowest current-year mailed value,272509,106411,25.000825688073395,65.08318042813455,2394
 2019,15.0,countywide,Low comparable-sale support,Q3,272494,12222,24.999449541284402,7.475229357798165,398
-2019,15.0,countywide,Low comparable-sale support,Q4 highest prior value,272484,14833,24.998532110091745,9.07217125382263,513
+2019,15.0,countywide,Low comparable-sale support,Q4 highest current-year mailed value,272484,14833,24.998532110091745,9.07217125382263,513
 2019,15.0,countywide,Prior stage disagreement,Q2,272513,34242,25.00119266055046,20.943119266055046,1265
-2019,15.0,countywide,Prior stage disagreement,Q1 lowest prior value,272509,30755,25.000825688073395,18.810397553516818,859
+2019,15.0,countywide,Prior stage disagreement,Q1 lowest current-year mailed value,272509,30755,25.000825688073395,18.810397553516818,859
 2019,15.0,countywide,Prior stage disagreement,Q3,272494,41298,24.999449541284402,25.258715596330276,1444
-2019,15.0,countywide,Prior stage disagreement,Q4 highest prior value,272484,57205,24.998532110091745,34.98776758409786,2162
+2019,15.0,countywide,Prior stage disagreement,Q4 highest current-year mailed value,272484,57205,24.998532110091745,34.98776758409786,2162
 2019,15.0,countywide,Combined lagged risk,Q2,272513,36327,25.00119266055046,22.21834862385321,1215
-2019,15.0,countywide,Combined lagged risk,Q1 lowest prior value,272509,96421,25.000825688073395,58.97308868501529,2561
+2019,15.0,countywide,Combined lagged risk,Q1 lowest current-year mailed value,272509,96421,25.000825688073395,58.97308868501529,2561
 2019,15.0,countywide,Combined lagged risk,Q3,272494,15619,24.999449541284402,9.552905198776758,500
-2019,15.0,countywide,Combined lagged risk,Q4 highest prior value,272484,15133,24.998532110091745,9.25565749235474,443
+2019,15.0,countywide,Combined lagged risk,Q4 highest current-year mailed value,272484,15133,24.998532110091745,9.25565749235474,443
 2019,15.0,countywide,"Expected sale-gap model, temporal and township holdout",Q2,272513,34392,25.00119266055046,21.0348623853211,1418
-2019,15.0,countywide,"Expected sale-gap model, temporal and township holdout",Q1 lowest prior value,272509,118482,25.000825688073395,72.46605504587156,3376
+2019,15.0,countywide,"Expected sale-gap model, temporal and township holdout",Q1 lowest current-year mailed value,272509,118482,25.000825688073395,72.46605504587156,3376
 2019,15.0,countywide,"Expected sale-gap model, temporal and township holdout",Q3,272494,7153,24.999449541284402,4.374923547400612,292
-2019,15.0,countywide,"Expected sale-gap model, temporal and township holdout",Q4 highest prior value,272484,3473,24.998532110091745,2.1241590214067276,154
+2019,15.0,countywide,"Expected sale-gap model, temporal and township holdout",Q4 highest current-year mailed value,272484,3473,24.998532110091745,2.1241590214067276,154
 2019,15.0,township_proportional,Prior value change,Q2,272513,31695,25.00119266055046,19.38532110091743,1090
-2019,15.0,township_proportional,Prior value change,Q1 lowest prior value,272509,40325,25.000825688073395,24.66360856269113,1168
+2019,15.0,township_proportional,Prior value change,Q1 lowest current-year mailed value,272509,40325,25.000825688073395,24.66360856269113,1168
 2019,15.0,township_proportional,Prior value change,Q3,272494,36474,24.999449541284402,22.308256880733946,1257
-2019,15.0,township_proportional,Prior value change,Q4 highest prior value,272484,55006,24.998532110091745,33.64281345565749,1928
+2019,15.0,township_proportional,Prior value change,Q4 highest current-year mailed value,272484,55006,24.998532110091745,33.64281345565749,1928
 2019,15.0,township_proportional,Prior parcel sale gap,Q2,272513,41255,25.00119266055046,25.232415902140673,1662
-2019,15.0,township_proportional,Prior parcel sale gap,Q1 lowest prior value,272509,39822,25.000825688073395,24.355963302752293,1356
+2019,15.0,township_proportional,Prior parcel sale gap,Q1 lowest current-year mailed value,272509,39822,25.000825688073395,24.355963302752293,1356
 2019,15.0,township_proportional,Prior parcel sale gap,Q3,272494,40962,24.999449541284402,25.053211009174312,1579
-2019,15.0,township_proportional,Prior parcel sale gap,Q4 highest prior value,272484,41461,24.998532110091745,25.35840978593272,1559
+2019,15.0,township_proportional,Prior parcel sale gap,Q4 highest current-year mailed value,272484,41461,24.998532110091745,25.35840978593272,1559
 2019,15.0,township_proportional,Prior neighborhood sale gap,Q2,272513,40338,25.00119266055046,24.671559633027524,1585
-2019,15.0,township_proportional,Prior neighborhood sale gap,Q1 lowest prior value,272509,60277,25.000825688073395,36.86666666666667,1599
+2019,15.0,township_proportional,Prior neighborhood sale gap,Q1 lowest current-year mailed value,272509,60277,25.000825688073395,36.86666666666667,1599
 2019,15.0,township_proportional,Prior neighborhood sale gap,Q3,272494,30273,24.999449541284402,18.51559633027523,1216
-2019,15.0,township_proportional,Prior neighborhood sale gap,Q4 highest prior value,272484,32612,24.998532110091745,19.946177370030583,1333
+2019,15.0,township_proportional,Prior neighborhood sale gap,Q4 highest current-year mailed value,272484,32612,24.998532110091745,19.946177370030583,1333
 2019,15.0,township_proportional,Low comparable-sale support,Q2,272513,33693,25.00119266055046,20.607339449541286,1065
-2019,15.0,township_proportional,Low comparable-sale support,Q1 lowest prior value,272509,58819,25.000825688073395,35.974923547400614,1188
+2019,15.0,township_proportional,Low comparable-sale support,Q1 lowest current-year mailed value,272509,58819,25.000825688073395,35.974923547400614,1188
 2019,15.0,township_proportional,Low comparable-sale support,Q3,272494,31990,24.999449541284402,19.565749235474005,1099
-2019,15.0,township_proportional,Low comparable-sale support,Q4 highest prior value,272484,38998,24.998532110091745,23.8519877675841,1351
+2019,15.0,township_proportional,Low comparable-sale support,Q4 highest current-year mailed value,272484,38998,24.998532110091745,23.8519877675841,1351
 2019,15.0,township_proportional,Prior stage disagreement,Q2,272513,37810,25.00119266055046,23.125382262996943,1409
-2019,15.0,township_proportional,Prior stage disagreement,Q1 lowest prior value,272509,38153,25.000825688073395,23.335168195718655,1084
+2019,15.0,township_proportional,Prior stage disagreement,Q1 lowest current-year mailed value,272509,38153,25.000825688073395,23.335168195718655,1084
 2019,15.0,township_proportional,Prior stage disagreement,Q3,272494,39920,24.999449541284402,24.415902140672785,1437
-2019,15.0,township_proportional,Prior stage disagreement,Q4 highest prior value,272484,47617,24.998532110091745,29.12354740061162,1781
+2019,15.0,township_proportional,Prior stage disagreement,Q4 highest current-year mailed value,272484,47617,24.998532110091745,29.12354740061162,1781
 2019,15.0,township_proportional,Combined lagged risk,Q2,272513,29119,25.00119266055046,17.809785932721713,1008
-2019,15.0,township_proportional,Combined lagged risk,Q1 lowest prior value,272509,59095,25.000825688073395,36.14373088685015,1520
+2019,15.0,township_proportional,Combined lagged risk,Q1 lowest current-year mailed value,272509,59095,25.000825688073395,36.14373088685015,1520
 2019,15.0,township_proportional,Combined lagged risk,Q3,272494,33874,24.999449541284402,20.718042813455657,1119
-2019,15.0,township_proportional,Combined lagged risk,Q4 highest prior value,272484,41412,24.998532110091745,25.328440366972476,1418
+2019,15.0,township_proportional,Combined lagged risk,Q4 highest current-year mailed value,272484,41412,24.998532110091745,25.328440366972476,1418
 2019,15.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q2,272513,39296,25.00119266055046,24.034250764525993,1557
-2019,15.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q1 lowest prior value,272509,61198,25.000825688073395,37.42996941896025,1670
+2019,15.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q1 lowest current-year mailed value,272509,61198,25.000825688073395,37.42996941896025,1670
 2019,15.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q3,272494,30712,24.999449541284402,18.78409785932722,1195
-2019,15.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q4 highest prior value,272484,32294,24.998532110091745,19.751681957186545,1268
+2019,15.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q4 highest current-year mailed value,272484,32294,24.998532110091745,19.751681957186545,1268
 2019,25.0,countywide,Prior value change,Q2,272513,57932,25.00119266055046,21.259449541284404,2039
-2019,25.0,countywide,Prior value change,Q1 lowest prior value,272509,68233,25.000825688073395,25.039633027522935,2005
+2019,25.0,countywide,Prior value change,Q1 lowest current-year mailed value,272509,68233,25.000825688073395,25.039633027522935,2005
 2019,25.0,countywide,Prior value change,Q3,272494,58942,24.999449541284402,21.630091743119266,2072
-2019,25.0,countywide,Prior value change,Q4 highest prior value,272484,87393,24.998532110091745,32.07082568807339,3431
+2019,25.0,countywide,Prior value change,Q4 highest current-year mailed value,272484,87393,24.998532110091745,32.07082568807339,3431
 2019,25.0,countywide,Prior parcel sale gap,Q2,272513,68224,25.00119266055046,25.036330275229357,2656
-2019,25.0,countywide,Prior parcel sale gap,Q1 lowest prior value,272509,66430,25.000825688073395,24.377981651376146,2114
+2019,25.0,countywide,Prior parcel sale gap,Q1 lowest current-year mailed value,272509,66430,25.000825688073395,24.377981651376146,2114
 2019,25.0,countywide,Prior parcel sale gap,Q3,272494,68572,24.999449541284402,25.164036697247706,2687
-2019,25.0,countywide,Prior parcel sale gap,Q4 highest prior value,272484,69274,24.998532110091745,25.421651376146787,2683
+2019,25.0,countywide,Prior parcel sale gap,Q4 highest current-year mailed value,272484,69274,24.998532110091745,25.421651376146787,2683
 2019,25.0,countywide,Prior neighborhood sale gap,Q2,272513,60398,25.00119266055046,22.16440366972477,2260
-2019,25.0,countywide,Prior neighborhood sale gap,Q1 lowest prior value,272509,182854,25.000825688073395,67.10238532110091,5221
+2019,25.0,countywide,Prior neighborhood sale gap,Q1 lowest current-year mailed value,272509,182854,25.000825688073395,67.10238532110091,5221
 2019,25.0,countywide,Prior neighborhood sale gap,Q3,272494,17569,24.999449541284402,6.447339449541285,651
-2019,25.0,countywide,Prior neighborhood sale gap,Q4 highest prior value,272484,11679,24.998532110091745,4.285871559633027,476
+2019,25.0,countywide,Prior neighborhood sale gap,Q4 highest current-year mailed value,272484,11679,24.998532110091745,4.285871559633027,476
 2019,25.0,countywide,Low comparable-sale support,Q2,272513,66891,25.00119266055046,24.547155963302753,1932
-2019,25.0,countywide,Low comparable-sale support,Q1 lowest prior value,272509,143010,25.000825688073395,52.48073394495413,3444
+2019,25.0,countywide,Low comparable-sale support,Q1 lowest current-year mailed value,272509,143010,25.000825688073395,52.48073394495413,3444
 2019,25.0,countywide,Low comparable-sale support,Q3,272494,34060,24.999449541284402,12.499082568807339,1131
-2019,25.0,countywide,Low comparable-sale support,Q4 highest prior value,272484,28539,24.998532110091745,10.47302752293578,987
+2019,25.0,countywide,Low comparable-sale support,Q4 highest current-year mailed value,272484,28539,24.998532110091745,10.47302752293578,987
 2019,25.0,countywide,Prior stage disagreement,Q2,272513,62174,25.00119266055046,22.816146788990824,2291
-2019,25.0,countywide,Prior stage disagreement,Q1 lowest prior value,272509,59230,25.000825688073395,21.735779816513762,1682
+2019,25.0,countywide,Prior stage disagreement,Q1 lowest current-year mailed value,272509,59230,25.000825688073395,21.735779816513762,1682
 2019,25.0,countywide,Prior stage disagreement,Q3,272494,68566,24.999449541284402,25.16183486238532,2552
-2019,25.0,countywide,Prior stage disagreement,Q4 highest prior value,272484,82530,24.998532110091745,30.28623853211009,3176
+2019,25.0,countywide,Prior stage disagreement,Q4 highest current-year mailed value,272484,82530,24.998532110091745,30.28623853211009,3176
 2019,25.0,countywide,Combined lagged risk,Q2,272513,66882,25.00119266055046,24.543853211009175,2198
-2019,25.0,countywide,Combined lagged risk,Q1 lowest prior value,272509,146203,25.000825688073395,53.652477064220186,3820
+2019,25.0,countywide,Combined lagged risk,Q1 lowest current-year mailed value,272509,146203,25.000825688073395,53.652477064220186,3820
 2019,25.0,countywide,Combined lagged risk,Q3,272494,30522,24.999449541284402,11.200733944954129,1001
-2019,25.0,countywide,Combined lagged risk,Q4 highest prior value,272484,28893,24.998532110091745,10.602935779816514,953
+2019,25.0,countywide,Combined lagged risk,Q4 highest current-year mailed value,272484,28893,24.998532110091745,10.602935779816514,953
 2019,25.0,countywide,"Expected sale-gap model, temporal and township holdout",Q2,272513,60144,25.00119266055046,22.07119266055046,2280
-2019,25.0,countywide,"Expected sale-gap model, temporal and township holdout",Q1 lowest prior value,272509,182243,25.000825688073395,66.87816513761467,5200
+2019,25.0,countywide,"Expected sale-gap model, temporal and township holdout",Q1 lowest current-year mailed value,272509,182243,25.000825688073395,66.87816513761467,5200
 2019,25.0,countywide,"Expected sale-gap model, temporal and township holdout",Q3,272494,17026,24.999449541284402,6.248073394495413,660
-2019,25.0,countywide,"Expected sale-gap model, temporal and township holdout",Q4 highest prior value,272484,13087,24.998532110091745,4.8025688073394495,653
+2019,25.0,countywide,"Expected sale-gap model, temporal and township holdout",Q4 highest current-year mailed value,272484,13087,24.998532110091745,4.8025688073394495,653
 2019,25.0,township_proportional,Prior value change,Q2,272513,56211,25.00119266055046,20.62788990825688,1975
-2019,25.0,township_proportional,Prior value change,Q1 lowest prior value,272509,65416,25.000825688073395,24.00587155963303,1850
+2019,25.0,township_proportional,Prior value change,Q1 lowest current-year mailed value,272509,65416,25.000825688073395,24.00587155963303,1850
 2019,25.0,township_proportional,Prior value change,Q3,272494,62946,24.999449541284402,23.099449541284404,2263
-2019,25.0,township_proportional,Prior value change,Q4 highest prior value,272484,87927,24.998532110091745,32.26678899082569,3206
+2019,25.0,township_proportional,Prior value change,Q4 highest current-year mailed value,272484,87927,24.998532110091745,32.26678899082569,3206
 2019,25.0,township_proportional,Prior parcel sale gap,Q2,272513,68328,25.00119266055046,25.074495412844037,2663
-2019,25.0,township_proportional,Prior parcel sale gap,Q1 lowest prior value,272509,67235,25.000825688073395,24.673394495412843,2129
+2019,25.0,township_proportional,Prior parcel sale gap,Q1 lowest current-year mailed value,272509,67235,25.000825688073395,24.673394495412843,2129
 2019,25.0,township_proportional,Prior parcel sale gap,Q3,272494,68268,24.999449541284402,25.052477064220184,2670
-2019,25.0,township_proportional,Prior parcel sale gap,Q4 highest prior value,272484,68669,24.998532110091745,25.199633027522935,2654
+2019,25.0,township_proportional,Prior parcel sale gap,Q4 highest current-year mailed value,272484,68669,24.998532110091745,25.199633027522935,2654
 2019,25.0,township_proportional,Prior neighborhood sale gap,Q2,272513,62593,25.00119266055046,22.969908256880736,2471
-2019,25.0,township_proportional,Prior neighborhood sale gap,Q1 lowest prior value,272509,99364,25.000825688073395,36.46385321100917,2811
+2019,25.0,township_proportional,Prior neighborhood sale gap,Q1 lowest current-year mailed value,272509,99364,25.000825688073395,36.46385321100917,2811
 2019,25.0,township_proportional,Prior neighborhood sale gap,Q3,272494,52559,24.999449541284402,19.28770642201835,2116
-2019,25.0,township_proportional,Prior neighborhood sale gap,Q4 highest prior value,272484,57984,24.998532110091745,21.278532110091742,2347
+2019,25.0,township_proportional,Prior neighborhood sale gap,Q4 highest current-year mailed value,272484,57984,24.998532110091745,21.278532110091742,2347
 2019,25.0,township_proportional,Low comparable-sale support,Q2,272513,58240,25.00119266055046,21.372477064220185,1877
-2019,25.0,township_proportional,Low comparable-sale support,Q1 lowest prior value,272509,92148,25.000825688073395,33.81577981651376,2053
+2019,25.0,township_proportional,Low comparable-sale support,Q1 lowest current-year mailed value,272509,92148,25.000825688073395,33.81577981651376,2053
 2019,25.0,township_proportional,Low comparable-sale support,Q3,272494,57032,24.999449541284402,20.929174311926605,2011
-2019,25.0,township_proportional,Low comparable-sale support,Q4 highest prior value,272484,65080,24.998532110091745,23.88256880733945,2356
+2019,25.0,township_proportional,Low comparable-sale support,Q4 highest current-year mailed value,272484,65080,24.998532110091745,23.88256880733945,2356
 2019,25.0,township_proportional,Prior stage disagreement,Q2,272513,65203,25.00119266055046,23.92770642201835,2406
-2019,25.0,township_proportional,Prior stage disagreement,Q1 lowest prior value,272509,65813,25.000825688073395,24.151559633027524,1889
+2019,25.0,township_proportional,Prior stage disagreement,Q1 lowest current-year mailed value,272509,65813,25.000825688073395,24.151559633027524,1889
 2019,25.0,township_proportional,Prior stage disagreement,Q3,272494,67017,24.999449541284402,24.593394495412845,2512
-2019,25.0,township_proportional,Prior stage disagreement,Q4 highest prior value,272484,74467,24.998532110091745,27.327339449541284,2825
+2019,25.0,township_proportional,Prior stage disagreement,Q4 highest current-year mailed value,272484,74467,24.998532110091745,27.327339449541284,2825
 2019,25.0,township_proportional,Combined lagged risk,Q2,272513,50833,25.00119266055046,18.654311926605505,1742
-2019,25.0,township_proportional,Combined lagged risk,Q1 lowest prior value,272509,97362,25.000825688073395,35.729174311926606,2548
+2019,25.0,township_proportional,Combined lagged risk,Q1 lowest current-year mailed value,272509,97362,25.000825688073395,35.729174311926606,2548
 2019,25.0,township_proportional,Combined lagged risk,Q3,272494,55912,24.999449541284402,20.51816513761468,1922
-2019,25.0,township_proportional,Combined lagged risk,Q4 highest prior value,272484,68393,24.998532110091745,25.098348623853212,2378
+2019,25.0,township_proportional,Combined lagged risk,Q4 highest current-year mailed value,272484,68393,24.998532110091745,25.098348623853212,2378
 2019,25.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q2,272513,63744,25.00119266055046,23.39229357798165,2488
-2019,25.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q1 lowest prior value,272509,97950,25.000825688073395,35.944954128440365,2764
+2019,25.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q1 lowest current-year mailed value,272509,97950,25.000825688073395,35.944954128440365,2764
 2019,25.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q3,272494,52698,24.999449541284402,19.338715596330275,1980
-2019,25.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q4 highest prior value,272484,58108,24.998532110091745,21.324036697247706,2290
-2020,5.0,countywide,Prior value change,Q1 lowest prior value,272577,2269,25.003187579173503,4.162615347924196,72
+2019,25.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q4 highest current-year mailed value,272484,58108,24.998532110091745,21.324036697247706,2290
+2020,5.0,countywide,Prior value change,Q1 lowest current-year mailed value,272577,2269,25.003187579173503,4.162615347924196,72
 2020,5.0,countywide,Prior value change,Q2,272540,7381,24.999793609981573,13.540883156909867,272
-2020,5.0,countywide,Prior value change,Q4 highest prior value,272533,23188,24.999151507702017,42.53976407565723,1010
+2020,5.0,countywide,Prior value change,Q4 highest current-year mailed value,272533,23188,24.999151507702017,42.53976407565723,1010
 2020,5.0,countywide,Prior value change,Q3,272519,21671,24.997867303142908,39.7567374195087,915
-2020,5.0,countywide,Prior parcel sale gap,Q1 lowest prior value,272577,11276,25.003187579173503,20.68649213891284,713
+2020,5.0,countywide,Prior parcel sale gap,Q1 lowest current-year mailed value,272577,11276,25.003187579173503,20.68649213891284,713
 2020,5.0,countywide,Prior parcel sale gap,Q2,272540,13922,24.999793609981573,25.540736392155424,691
-2020,5.0,countywide,Prior parcel sale gap,Q4 highest prior value,272533,14881,24.999151507702017,27.300078886055513,567
+2020,5.0,countywide,Prior parcel sale gap,Q4 highest current-year mailed value,272533,14881,24.999151507702017,27.300078886055513,567
 2020,5.0,countywide,Prior parcel sale gap,Q3,272519,14430,24.997867303142908,26.47269258287622,622
-2020,5.0,countywide,Prior neighborhood sale gap,Q1 lowest prior value,272577,42367,25.003187579173503,77.72477939422848,1169
+2020,5.0,countywide,Prior neighborhood sale gap,Q1 lowest current-year mailed value,272577,42367,25.003187579173503,77.72477939422848,1169
 2020,5.0,countywide,Prior neighborhood sale gap,Q2,272540,6993,24.999793609981573,12.8290740978554,342
-2020,5.0,countywide,Prior neighborhood sale gap,Q4 highest prior value,272533,2722,24.999151507702017,4.993670769964593,138
+2020,5.0,countywide,Prior neighborhood sale gap,Q4 highest current-year mailed value,272533,2722,24.999151507702017,4.993670769964593,138
 2020,5.0,countywide,Prior neighborhood sale gap,Q3,272519,2427,24.997867303142908,4.452475737951531,99
-2020,5.0,countywide,Low comparable-sale support,Q1 lowest prior value,272577,38728,25.003187579173503,71.048817626447,715
+2020,5.0,countywide,Low comparable-sale support,Q1 lowest current-year mailed value,272577,38728,25.003187579173503,71.048817626447,715
 2020,5.0,countywide,Low comparable-sale support,Q2,272540,7181,24.999793609981573,13.173971270799317,194
-2020,5.0,countywide,Low comparable-sale support,Q4 highest prior value,272533,4169,24.999151507702017,7.648278265974426,170
+2020,5.0,countywide,Low comparable-sale support,Q4 highest current-year mailed value,272533,4169,24.999151507702017,7.648278265974426,170
 2020,5.0,countywide,Low comparable-sale support,Q3,272519,4431,24.997867303142908,8.128932836779247,147
-2020,5.0,countywide,Prior stage disagreement,Q1 lowest prior value,272577,3703,25.003187579173503,6.7933735713368435,175
+2020,5.0,countywide,Prior stage disagreement,Q1 lowest current-year mailed value,272577,3703,25.003187579173503,6.7933735713368435,175
 2020,5.0,countywide,Prior stage disagreement,Q2,272540,7601,24.999793609981573,13.944486231631474,296
-2020,5.0,countywide,Prior stage disagreement,Q4 highest prior value,272533,28732,24.999151507702017,52.71056155864169,1275
+2020,5.0,countywide,Prior stage disagreement,Q4 highest current-year mailed value,272533,28732,24.999151507702017,52.71056155864169,1275
 2020,5.0,countywide,Prior stage disagreement,Q3,272519,14473,24.997867303142908,26.55157863838999,515
-2020,5.0,countywide,Combined lagged risk,Q1 lowest prior value,272577,23360,25.003187579173503,42.855308297712305,647
+2020,5.0,countywide,Combined lagged risk,Q1 lowest current-year mailed value,272577,23360,25.003187579173503,42.855308297712305,647
 2020,5.0,countywide,Combined lagged risk,Q2,272540,7165,24.999793609981573,13.144618319910473,200
-2020,5.0,countywide,Combined lagged risk,Q4 highest prior value,272533,13868,24.999151507702017,25.441670182905575,602
+2020,5.0,countywide,Combined lagged risk,Q4 highest current-year mailed value,272533,13868,24.999151507702017,25.441670182905575,602
 2020,5.0,countywide,Combined lagged risk,Q3,272519,10116,24.997867303142908,18.55840319947165,346
-2020,5.0,countywide,"Expected sale-gap model, temporal and township holdout",Q1 lowest prior value,272577,45017,25.003187579173503,82.58636188519327,1257
+2020,5.0,countywide,"Expected sale-gap model, temporal and township holdout",Q1 lowest current-year mailed value,272577,45017,25.003187579173503,82.58636188519327,1257
 2020,5.0,countywide,"Expected sale-gap model, temporal and township holdout",Q2,272540,4693,24.999793609981573,8.609587407584069,211
-2020,5.0,countywide,"Expected sale-gap model, temporal and township holdout",Q4 highest prior value,272533,2840,24.999151507702017,5.210148782769818,149
+2020,5.0,countywide,"Expected sale-gap model, temporal and township holdout",Q4 highest current-year mailed value,272533,2840,24.999151507702017,5.210148782769818,149
 2020,5.0,countywide,"Expected sale-gap model, temporal and township holdout",Q3,272519,1959,24.997867303142908,3.5939019244528425,82
-2020,5.0,township_proportional,Prior value change,Q1 lowest prior value,272577,10710,25.003187579173503,19.648131501219982,317
+2020,5.0,township_proportional,Prior value change,Q1 lowest current-year mailed value,272577,10710,25.003187579173503,19.648131501219982,317
 2020,5.0,township_proportional,Prior value change,Q2,272540,12418,24.999793609981573,22.781559008604084,414
-2020,5.0,township_proportional,Prior value change,Q4 highest prior value,272533,16631,24.999151507702017,30.510557889522833,724
+2020,5.0,township_proportional,Prior value change,Q4 highest current-year mailed value,272533,16631,24.999151507702017,30.510557889522833,724
 2020,5.0,township_proportional,Prior value change,Q3,272519,14750,24.997867303142908,27.059751600653104,582
-2020,5.0,township_proportional,Prior parcel sale gap,Q1 lowest prior value,272577,12163,25.003187579173503,22.313746353813134,739
+2020,5.0,township_proportional,Prior parcel sale gap,Q1 lowest current-year mailed value,272577,12163,25.003187579173503,22.313746353813134,739
 2020,5.0,township_proportional,Prior parcel sale gap,Q2,272540,14006,24.999793609981573,25.694839384321856,697
-2020,5.0,township_proportional,Prior parcel sale gap,Q4 highest prior value,272533,14173,24.999151507702017,26.001210809224165,529
+2020,5.0,township_proportional,Prior parcel sale gap,Q4 highest current-year mailed value,272533,14173,24.999151507702017,26.001210809224165,529
 2020,5.0,township_proportional,Prior parcel sale gap,Q3,272519,14167,24.997867303142908,25.99020345264085,612
-2020,5.0,township_proportional,Prior neighborhood sale gap,Q1 lowest prior value,272577,19808,25.003187579173503,36.33895320038893,526
+2020,5.0,township_proportional,Prior neighborhood sale gap,Q1 lowest current-year mailed value,272577,19808,25.003187579173503,36.33895320038893,526
 2020,5.0,township_proportional,Prior neighborhood sale gap,Q2,272540,13755,24.999793609981573,25.234364967253114,516
-2020,5.0,township_proportional,Prior neighborhood sale gap,Q4 highest prior value,272533,11884,24.999151507702017,21.801904272688915,549
+2020,5.0,township_proportional,Prior neighborhood sale gap,Q4 highest current-year mailed value,272533,11884,24.999151507702017,21.801904272688915,549
 2020,5.0,township_proportional,Prior neighborhood sale gap,Q3,272519,9062,24.997867303142908,16.624777559669045,373
-2020,5.0,township_proportional,Low comparable-sale support,Q1 lowest prior value,272577,18367,25.003187579173503,33.69535306096241,333
+2020,5.0,township_proportional,Low comparable-sale support,Q1 lowest current-year mailed value,272577,18367,25.003187579173503,33.69535306096241,333
 2020,5.0,township_proportional,Low comparable-sale support,Q2,272540,10035,24.999793609981573,18.409803885596872,286
-2020,5.0,township_proportional,Low comparable-sale support,Q4 highest prior value,272533,15154,24.999151507702017,27.800913610596414,626
+2020,5.0,township_proportional,Low comparable-sale support,Q4 highest current-year mailed value,272533,15154,24.999151507702017,27.800913610596414,626
 2020,5.0,township_proportional,Low comparable-sale support,Q3,272519,10953,24.997867303142908,20.093929442844303,404
-2020,5.0,township_proportional,Prior stage disagreement,Q1 lowest prior value,272577,12135,25.003187579173503,22.262378689757654,423
+2020,5.0,township_proportional,Prior stage disagreement,Q1 lowest current-year mailed value,272577,12135,25.003187579173503,22.262378689757654,423
 2020,5.0,township_proportional,Prior stage disagreement,Q2,272540,12011,24.999793609981573,22.034893320369115,460
-2020,5.0,township_proportional,Prior stage disagreement,Q4 highest prior value,272533,17533,24.999151507702017,32.16533049588141,755
+2020,5.0,township_proportional,Prior stage disagreement,Q4 highest current-year mailed value,272533,17533,24.999151507702017,32.16533049588141,755
 2020,5.0,township_proportional,Prior stage disagreement,Q3,272519,12830,24.997867303142908,23.53739749399182,463
-2020,5.0,township_proportional,Combined lagged risk,Q1 lowest prior value,272577,16645,25.003187579173503,30.53624172155057,596
+2020,5.0,township_proportional,Combined lagged risk,Q1 lowest current-year mailed value,272577,16645,25.003187579173503,30.53624172155057,596
 2020,5.0,township_proportional,Combined lagged risk,Q2,272540,11924,24.999793609981573,21.875286649911025,400
-2020,5.0,township_proportional,Combined lagged risk,Q4 highest prior value,272533,14358,24.999151507702017,26.340604303876425,582
+2020,5.0,township_proportional,Combined lagged risk,Q4 highest current-year mailed value,272533,14358,24.999151507702017,26.340604303876425,582
 2020,5.0,township_proportional,Combined lagged risk,Q3,272519,11582,24.997867303142908,21.247867324661982,391
-2020,5.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q1 lowest prior value,272577,19491,25.003187579173503,35.7573978609037,550
+2020,5.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q1 lowest current-year mailed value,272577,19491,25.003187579173503,35.7573978609037,550
 2020,5.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q2,272540,11715,24.999793609981573,21.491863728925498,474
-2020,5.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q4 highest prior value,272533,13347,24.999151507702017,24.485864719587592,641
+2020,5.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q4 highest current-year mailed value,272533,13347,24.999151507702017,24.485864719587592,641
 2020,5.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q3,272519,9956,24.997867303142908,18.264873690583208,397
-2020,15.0,countywide,Prior value change,Q1 lowest prior value,272577,8679,25.003187579173503,5.307412888470335,240
+2020,15.0,countywide,Prior value change,Q1 lowest current-year mailed value,272577,8679,25.003187579173503,5.307412888470335,240
 2020,15.0,countywide,Prior value change,Q2,272540,25832,24.999793609981573,15.796876337707765,940
-2020,15.0,countywide,Prior value change,Q4 highest prior value,272533,64551,24.999151507702017,39.47445666132603,2918
+2020,15.0,countywide,Prior value change,Q4 highest current-year mailed value,272533,64551,24.999151507702017,39.47445666132603,2918
 2020,15.0,countywide,Prior value change,Q3,272519,64464,24.997867303142908,39.42125411249587,2754
-2020,15.0,countywide,Prior parcel sale gap,Q1 lowest prior value,272577,38753,25.003187579173503,23.698372124310506,1518
+2020,15.0,countywide,Prior parcel sale gap,Q1 lowest current-year mailed value,272577,38753,25.003187579173503,23.698372124310506,1518
 2020,15.0,countywide,Prior parcel sale gap,Q2,272540,41190,24.999793609981573,25.188655015104633,1751
-2020,15.0,countywide,Prior parcel sale gap,Q4 highest prior value,272533,42140,24.999151507702017,25.769602387387938,1829
+2020,15.0,countywide,Prior parcel sale gap,Q4 highest current-year mailed value,272533,42140,24.999151507702017,25.769602387387938,1829
 2020,15.0,countywide,Prior parcel sale gap,Q3,272519,41443,24.997867303142908,25.343370473196924,1803
-2020,15.0,countywide,Prior neighborhood sale gap,Q1 lowest prior value,272577,117307,25.003187579173503,71.73599305309247,3571
+2020,15.0,countywide,Prior neighborhood sale gap,Q1 lowest current-year mailed value,272577,117307,25.003187579173503,71.73599305309247,3571
 2020,15.0,countywide,Prior neighborhood sale gap,Q2,272540,31161,24.999793609981573,19.05568533444223,1285
-2020,15.0,countywide,Prior neighborhood sale gap,Q4 highest prior value,272533,7506,24.999151507702017,4.590095764587894,331
+2020,15.0,countywide,Prior neighborhood sale gap,Q4 highest current-year mailed value,272533,7506,24.999151507702017,4.590095764587894,331
 2020,15.0,countywide,Prior neighborhood sale gap,Q3,272519,7552,24.997867303142908,4.618225847877402,286
-2020,15.0,countywide,Low comparable-sale support,Q1 lowest prior value,272577,95987,25.003187579173503,58.69831097195553,2269
+2020,15.0,countywide,Low comparable-sale support,Q1 lowest current-year mailed value,272577,95987,25.003187579173503,58.69831097195553,2269
 2020,15.0,countywide,Low comparable-sale support,Q2,272540,35846,24.999793609981573,21.92067316512359,1051
-2020,15.0,countywide,Low comparable-sale support,Q4 highest prior value,272533,16311,24.999151507702017,9.97456062032949,690
+2020,15.0,countywide,Low comparable-sale support,Q4 highest current-year mailed value,272533,16311,24.999151507702017,9.97456062032949,690
 2020,15.0,countywide,Low comparable-sale support,Q3,272519,15382,24.997867303142908,9.406455242591392,533
-2020,15.0,countywide,Prior stage disagreement,Q1 lowest prior value,272577,30535,25.003187579173503,18.67287159228502,961
+2020,15.0,countywide,Prior stage disagreement,Q1 lowest current-year mailed value,272577,30535,25.003187579173503,18.67287159228502,961
 2020,15.0,countywide,Prior stage disagreement,Q2,272540,34442,24.999793609981573,21.06209410124384,1354
-2020,15.0,countywide,Prior stage disagreement,Q4 highest prior value,272533,56487,24.999151507702017,34.543130755965414,2546
+2020,15.0,countywide,Prior stage disagreement,Q4 highest current-year mailed value,272533,56487,24.999151507702017,34.543130755965414,2546
 2020,15.0,countywide,Prior stage disagreement,Q3,272519,42062,24.997867303142908,25.72190355050573,1705
-2020,15.0,countywide,Combined lagged risk,Q1 lowest prior value,272577,89859,25.003187579173503,54.95089465895332,2384
+2020,15.0,countywide,Combined lagged risk,Q1 lowest current-year mailed value,272577,89859,25.003187579173503,54.95089465895332,2384
 2020,15.0,countywide,Combined lagged risk,Q2,272540,22182,24.999793609981573,13.564815381040324,673
-2020,15.0,countywide,Combined lagged risk,Q4 highest prior value,272533,29183,24.999151507702017,17.84609175299341,1266
+2020,15.0,countywide,Combined lagged risk,Q4 highest current-year mailed value,272533,29183,24.999151507702017,17.84609175299341,1266
 2020,15.0,countywide,Combined lagged risk,Q3,272519,22302,24.997867303142908,13.638198207012952,786
-2020,15.0,countywide,"Expected sale-gap model, temporal and township holdout",Q1 lowest prior value,272577,120856,25.003187579173503,73.90629013123295,3612
+2020,15.0,countywide,"Expected sale-gap model, temporal and township holdout",Q1 lowest current-year mailed value,272577,120856,25.003187579173503,73.90629013123295,3612
 2020,15.0,countywide,"Expected sale-gap model, temporal and township holdout",Q2,272540,29802,24.999793609981573,18.224624830302215,1187
-2020,15.0,countywide,"Expected sale-gap model, temporal and township holdout",Q4 highest prior value,272533,6762,24.999151507702017,4.1351222435576,325
+2020,15.0,countywide,"Expected sale-gap model, temporal and township holdout",Q4 highest current-year mailed value,272533,6762,24.999151507702017,4.1351222435576,325
 2020,15.0,countywide,"Expected sale-gap model, temporal and township holdout",Q3,272519,6106,24.997867303142908,3.733962794907232,225
-2020,15.0,township_proportional,Prior value change,Q1 lowest prior value,272577,33401,25.003187579173503,20.425498085931288,1032
+2020,15.0,township_proportional,Prior value change,Q1 lowest current-year mailed value,272577,33401,25.003187579173503,20.425498085931288,1032
 2020,15.0,township_proportional,Prior value change,Q2,272540,36793,24.999793609981573,22.499785966757578,1302
-2020,15.0,township_proportional,Prior value change,Q4 highest prior value,272533,48212,24.999151507702017,29.482773381602925,2057
+2020,15.0,township_proportional,Prior value change,Q4 highest current-year mailed value,272533,48212,24.999151507702017,29.482773381602925,2057
 2020,15.0,township_proportional,Prior value change,Q3,272519,45120,24.997867303142908,27.591942565708205,1798
-2020,15.0,township_proportional,Prior parcel sale gap,Q1 lowest prior value,272577,39618,25.003187579173503,24.2273399948632,1531
+2020,15.0,township_proportional,Prior parcel sale gap,Q1 lowest current-year mailed value,272577,39618,25.003187579173503,24.2273399948632,1531
 2020,15.0,township_proportional,Prior parcel sale gap,Q2,272540,41300,24.999793609981573,25.255922605579542,1741
-2020,15.0,township_proportional,Prior parcel sale gap,Q4 highest prior value,272533,41416,24.999151507702017,25.32685933735308,1796
+2020,15.0,township_proportional,Prior parcel sale gap,Q4 highest current-year mailed value,272533,41416,24.999151507702017,25.32685933735308,1796
 2020,15.0,township_proportional,Prior parcel sale gap,Q3,272519,41192,24.997867303142908,25.189878062204176,1791
-2020,15.0,township_proportional,Prior neighborhood sale gap,Q1 lowest prior value,272577,60354,25.003187579173503,36.90789232293336,1733
+2020,15.0,township_proportional,Prior neighborhood sale gap,Q1 lowest current-year mailed value,272577,60354,25.003187579173503,36.90789232293336,1733
 2020,15.0,township_proportional,Prior neighborhood sale gap,Q2,272540,38897,24.999793609981573,23.786431515477663,1534
-2020,15.0,township_proportional,Prior neighborhood sale gap,Q4 highest prior value,272533,35017,24.999151507702017,21.41372014236268,1626
+2020,15.0,township_proportional,Prior neighborhood sale gap,Q4 highest current-year mailed value,272533,35017,24.999151507702017,21.41372014236268,1626
 2020,15.0,township_proportional,Prior neighborhood sale gap,Q3,272519,29258,24.997867303142908,17.8919560192263,1180
-2020,15.0,township_proportional,Low comparable-sale support,Q1 lowest prior value,272577,55251,25.003187579173503,33.78728764844734,1148
+2020,15.0,township_proportional,Low comparable-sale support,Q1 lowest current-year mailed value,272577,55251,25.003187579173503,33.78728764844734,1148
 2020,15.0,township_proportional,Low comparable-sale support,Q2,272540,38235,24.999793609981573,23.38160292552866,1183
-2020,15.0,township_proportional,Low comparable-sale support,Q4 highest prior value,272533,35453,24.999151507702017,21.68034441006323,1538
+2020,15.0,township_proportional,Low comparable-sale support,Q4 highest current-year mailed value,272533,35453,24.999151507702017,21.68034441006323,1538
 2020,15.0,township_proportional,Low comparable-sale support,Q3,272519,34587,24.997867303142908,21.150765015960765,1261
-2020,15.0,township_proportional,Prior stage disagreement,Q1 lowest prior value,272577,39224,25.003187579173503,23.98639971625307,1223
+2020,15.0,township_proportional,Prior stage disagreement,Q1 lowest current-year mailed value,272577,39224,25.003187579173503,23.98639971625307,1223
 2020,15.0,township_proportional,Prior stage disagreement,Q2,272540,38431,24.999793609981573,23.501461541283955,1496
-2020,15.0,township_proportional,Prior stage disagreement,Q4 highest prior value,272533,46277,24.999151507702017,28.299475312794296,2068
+2020,15.0,township_proportional,Prior stage disagreement,Q4 highest current-year mailed value,272533,46277,24.999151507702017,28.299475312794296,2068
 2020,15.0,township_proportional,Prior stage disagreement,Q3,272519,39594,24.997867303142908,24.212663429668677,1568
-2020,15.0,township_proportional,Combined lagged risk,Q1 lowest prior value,272577,58204,25.003187579173503,35.593116690923765,1560
+2020,15.0,township_proportional,Combined lagged risk,Q1 lowest current-year mailed value,272577,58204,25.003187579173503,35.593116690923765,1560
 2020,15.0,township_proportional,Combined lagged risk,Q2,272540,32726,24.999793609981573,20.012719689835254,1130
-2020,15.0,township_proportional,Combined lagged risk,Q4 highest prior value,272533,39100,24.999151507702017,23.910570796081355,1621
+2020,15.0,township_proportional,Combined lagged risk,Q4 highest current-year mailed value,272533,39100,24.999151507702017,23.910570796081355,1621
 2020,15.0,township_proportional,Combined lagged risk,Q3,272519,33496,24.997867303142908,20.48359282315962,1253
-2020,15.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q1 lowest prior value,272577,60825,25.003187579173503,37.19591991487592,1733
+2020,15.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q1 lowest current-year mailed value,272577,60825,25.003187579173503,37.19591991487592,1733
 2020,15.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q2,272540,35541,24.999793609981573,21.73415848244316,1365
-2020,15.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q4 highest prior value,272533,36789,24.999151507702017,22.49733987255849,1696
+2020,15.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q4 highest current-year mailed value,272533,36789,24.999151507702017,22.49733987255849,1696
 2020,15.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q3,272519,30371,24.997867303142908,18.572581730122426,1207
-2020,25.0,countywide,Prior value change,Q1 lowest prior value,272577,17525,25.003187579173503,6.430177990262087,494
+2020,25.0,countywide,Prior value change,Q1 lowest current-year mailed value,272577,17525,25.003187579173503,6.430177990262087,494
 2020,25.0,countywide,Prior value change,Q2,272540,49143,24.999793609981573,18.03128313697288,1814
-2020,25.0,countywide,Prior value change,Q4 highest prior value,272533,106472,24.999151507702017,39.066129014504135,4844
+2020,25.0,countywide,Prior value change,Q4 highest current-year mailed value,272533,106472,24.999151507702017,39.066129014504135,4844
 2020,25.0,countywide,Prior value change,Q3,272519,99403,24.997867303142908,36.472409858260896,4234
-2020,25.0,countywide,Prior parcel sale gap,Q1 lowest prior value,272577,66237,25.003187579173503,24.303320943851062,2270
+2020,25.0,countywide,Prior parcel sale gap,Q1 lowest current-year mailed value,272577,66237,25.003187579173503,24.303320943851062,2270
 2020,25.0,countywide,Prior parcel sale gap,Q2,272540,68374,24.999793609981573,25.087417398355488,2760
-2020,25.0,countywide,Prior parcel sale gap,Q4 highest prior value,272533,69366,24.999151507702017,25.451396660343505,3086
+2020,25.0,countywide,Prior parcel sale gap,Q4 highest current-year mailed value,272533,69366,24.999151507702017,25.451396660343505,3086
 2020,25.0,countywide,Prior parcel sale gap,Q3,272519,68566,24.997867303142908,25.157864997449945,2978
-2020,25.0,countywide,Prior neighborhood sale gap,Q1 lowest prior value,272577,183494,25.003187579173503,67.32662368873902,5659
+2020,25.0,countywide,Prior neighborhood sale gap,Q1 lowest current-year mailed value,272577,183494,25.003187579173503,67.32662368873902,5659
 2020,25.0,countywide,Prior neighborhood sale gap,Q2,272540,61346,24.999793609981573,22.50874173983555,2265
-2020,25.0,countywide,Prior neighborhood sale gap,Q4 highest prior value,272533,12129,24.999151507702017,4.450306924045013,557
+2020,25.0,countywide,Prior neighborhood sale gap,Q4 highest current-year mailed value,272533,12129,24.999151507702017,4.450306924045013,557
 2020,25.0,countywide,Prior neighborhood sale gap,Q3,272519,15574,24.997867303142908,5.714327647380413,555
-2020,25.0,countywide,Low comparable-sale support,Q1 lowest prior value,272577,129547,25.003187579173503,47.5326829160903,3245
+2020,25.0,countywide,Low comparable-sale support,Q1 lowest current-year mailed value,272577,129547,25.003187579173503,47.5326829160903,3245
 2020,25.0,countywide,Low comparable-sale support,Q2,272540,64969,24.999793609981573,23.838073258164766,1905
-2020,25.0,countywide,Low comparable-sale support,Q4 highest prior value,272533,34305,24.999151507702017,12.587004619454545,1414
+2020,25.0,countywide,Low comparable-sale support,Q4 highest current-year mailed value,272533,34305,24.999151507702017,12.587004619454545,1414
 2020,25.0,countywide,Low comparable-sale support,Q3,272519,43722,24.997867303142908,16.042239206290382,1531
-2020,25.0,countywide,Prior stage disagreement,Q1 lowest prior value,272577,58858,25.003187579173503,21.595858268236572,1784
+2020,25.0,countywide,Prior stage disagreement,Q1 lowest current-year mailed value,272577,58858,25.003187579173503,21.595858268236572,1784
 2020,25.0,countywide,Prior stage disagreement,Q2,272540,62539,24.999793609981573,22.946470832125573,2417
-2020,25.0,countywide,Prior stage disagreement,Q4 highest prior value,272533,81981,24.999151507702017,30.08002406959636,3655
+2020,25.0,countywide,Prior stage disagreement,Q4 highest current-year mailed value,272533,81981,24.999151507702017,30.08002406959636,3655
 2020,25.0,countywide,Prior stage disagreement,Q3,272519,69165,24.997867303142908,25.3776468300415,2864
-2020,25.0,countywide,Combined lagged risk,Q1 lowest prior value,272577,140614,25.003187579173503,51.59332655764411,3873
+2020,25.0,countywide,Combined lagged risk,Q1 lowest current-year mailed value,272577,140614,25.003187579173503,51.59332655764411,3873
 2020,25.0,countywide,Combined lagged risk,Q2,272540,49183,24.999793609981573,18.04595972011756,1528
-2020,25.0,countywide,Combined lagged risk,Q4 highest prior value,272533,44843,24.999151507702017,16.453550448919987,1865
+2020,25.0,countywide,Combined lagged risk,Q4 highest current-year mailed value,272533,44843,24.999151507702017,16.453550448919987,1865
 2020,25.0,countywide,Combined lagged risk,Q3,272519,37903,24.997867303142908,13.90716327331834,1338
-2020,25.0,countywide,"Expected sale-gap model, temporal and township holdout",Q1 lowest prior value,272577,181031,25.003187579173503,66.42291308160547,5507
+2020,25.0,countywide,"Expected sale-gap model, temporal and township holdout",Q1 lowest current-year mailed value,272577,181031,25.003187579173503,66.42291308160547,5507
 2020,25.0,countywide,"Expected sale-gap model, temporal and township holdout",Q2,272540,60163,24.999793609981573,22.074681793331695,2229
-2020,25.0,countywide,"Expected sale-gap model, temporal and township holdout",Q4 highest prior value,272533,14511,24.999151507702017,5.324297450310593,710
+2020,25.0,countywide,"Expected sale-gap model, temporal and township holdout",Q4 highest current-year mailed value,272533,14511,24.999151507702017,5.324297450310593,710
 2020,25.0,countywide,"Expected sale-gap model, temporal and township holdout",Q3,272519,16838,24.997867303142908,6.1781076747522405,610
-2020,25.0,township_proportional,Prior value change,Q1 lowest prior value,272577,60543,25.003187579173503,22.214109333206135,1854
+2020,25.0,township_proportional,Prior value change,Q1 lowest current-year mailed value,272577,60543,25.003187579173503,22.214109333206135,1854
 2020,25.0,township_proportional,Prior value change,Q2,272540,61958,24.999793609981573,22.733293461949124,2310
-2020,25.0,township_proportional,Prior value change,Q4 highest prior value,272533,77013,24.999151507702017,28.25719244302734,3353
+2020,25.0,township_proportional,Prior value change,Q4 highest current-year mailed value,272533,77013,24.999151507702017,28.25719244302734,3353
 2020,25.0,township_proportional,Prior value change,Q3,272519,73029,24.997867303142908,26.7954047618174,2992
-2020,25.0,township_proportional,Prior parcel sale gap,Q1 lowest prior value,272577,66979,25.003187579173503,24.57557156118484,2284
+2020,25.0,township_proportional,Prior parcel sale gap,Q1 lowest current-year mailed value,272577,66979,25.003187579173503,24.57557156118484,2284
 2020,25.0,township_proportional,Prior parcel sale gap,Q2,272540,68506,24.999793609981573,25.135850122732926,2764
-2020,25.0,township_proportional,Prior parcel sale gap,Q4 highest prior value,272533,68653,24.999151507702017,25.189786565789618,3034
+2020,25.0,township_proportional,Prior parcel sale gap,Q4 highest current-year mailed value,272533,68653,24.999151507702017,25.189786565789618,3034
 2020,25.0,township_proportional,Prior parcel sale gap,Q3,272519,68405,24.997867303142908,25.098791750292616,2971
-2020,25.0,township_proportional,Prior neighborhood sale gap,Q1 lowest prior value,272577,100758,25.003187579173503,36.969579112286866,2885
+2020,25.0,township_proportional,Prior neighborhood sale gap,Q1 lowest current-year mailed value,272577,100758,25.003187579173503,36.969579112286866,2885
 2020,25.0,township_proportional,Prior neighborhood sale gap,Q2,272540,64763,24.999793609981573,23.762488854969675,2518
-2020,25.0,township_proportional,Prior neighborhood sale gap,Q4 highest prior value,272533,56979,24.999151507702017,20.906425775015318,2694
+2020,25.0,township_proportional,Prior neighborhood sale gap,Q4 highest current-year mailed value,272533,56979,24.999151507702017,20.906425775015318,2694
 2020,25.0,township_proportional,Prior neighborhood sale gap,Q3,272519,50043,24.997867303142908,18.361506257728138,2121
-2020,25.0,township_proportional,Low comparable-sale support,Q1 lowest prior value,272577,86624,25.003187579173503,31.783608458114866,1966
+2020,25.0,township_proportional,Low comparable-sale support,Q1 lowest current-year mailed value,272577,86624,25.003187579173503,31.783608458114866,1966
 2020,25.0,township_proportional,Low comparable-sale support,Q2,272540,63575,24.999793609981573,23.326594335572736,2039
-2020,25.0,township_proportional,Low comparable-sale support,Q4 highest prior value,272533,60910,24.999151507702017,22.34876698355856,2609
+2020,25.0,township_proportional,Low comparable-sale support,Q4 highest current-year mailed value,272533,60910,24.999151507702017,22.34876698355856,2609
 2020,25.0,township_proportional,Low comparable-sale support,Q3,272519,61434,24.997867303142908,22.54103022275384,2274
-2020,25.0,township_proportional,Prior stage disagreement,Q1 lowest prior value,272577,66683,25.003187579173503,24.466964845914223,2046
+2020,25.0,township_proportional,Prior stage disagreement,Q1 lowest current-year mailed value,272577,66683,25.003187579173503,24.466964845914223,2046
 2020,25.0,township_proportional,Prior stage disagreement,Q2,272540,65737,24.999793609981573,24.119863654542584,2552
-2020,25.0,township_proportional,Prior stage disagreement,Q4 highest prior value,272533,73203,24.999151507702017,26.85924789849675,3243
+2020,25.0,township_proportional,Prior stage disagreement,Q4 highest current-year mailed value,272533,73203,24.999151507702017,26.85924789849675,3243
 2020,25.0,township_proportional,Prior stage disagreement,Q3,272519,66920,24.997867303142908,24.553923601046442,2741
-2020,25.0,township_proportional,Combined lagged risk,Q1 lowest prior value,272577,96270,25.003187579173503,35.322866483453986,2606
+2020,25.0,township_proportional,Combined lagged risk,Q1 lowest current-year mailed value,272577,96270,25.003187579173503,35.322866483453986,2606
 2020,25.0,township_proportional,Combined lagged risk,Q2,272540,56237,24.999793609981573,20.63417515768154,1994
-2020,25.0,township_proportional,Combined lagged risk,Q4 highest prior value,272533,63255,24.999151507702017,23.20918167041531,2703
+2020,25.0,township_proportional,Combined lagged risk,Q4 highest current-year mailed value,272533,63255,24.999151507702017,23.20918167041531,2703
 2020,25.0,township_proportional,Combined lagged risk,Q3,272519,56781,24.997867303142908,20.833776688449163,2198
-2020,25.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q1 lowest prior value,272577,100404,25.003187579173503,36.839691351456466,2845
+2020,25.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q1 lowest current-year mailed value,272577,100404,25.003187579173503,36.839691351456466,2845
 2020,25.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q2,272540,61308,24.999793609981573,22.494798985848103,2385
-2020,25.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q4 highest prior value,272533,56668,24.999151507702017,20.792315341065446,2597
+2020,25.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q4 highest current-year mailed value,272533,56668,24.999151507702017,20.792315341065446,2597
 2020,25.0,township_proportional,"Expected sale-gap model, temporal and township holdout",Q3,272519,54163,24.997867303142908,19.87319432162998,2166
