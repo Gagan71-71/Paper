@@ -1,33 +1,22 @@
 # Authorship and AI-use record
 
-**Record date:** 2026-12-12  
-**Repository audited:** `Gagan71-71/Paper`  
-**Audited release commit:** `c5913f14497a230bb57382d6facf65a8c12107a9`
+**Updated:** 17 December 2026  
+**Repository:** `Gagan71-71/Paper`
 
 ## Author contribution
 
-The author originated the research idea and research questions, set the objectives and direction, developed the study design, methodology, and analysis plan, interpreted the findings, made the final research decisions, and wrote and edited the manuscript, including its sections, tables, and figure captions.
+The author originated the research questions and ideas, set the study objectives, developed the methodology and analysis plan, and determined what needed to be tested. The validation questions, research checks, comparison criteria, and interpretation of the results were the author's work. The author made the research decisions and is responsible for the conclusions and final manuscript.
 
 ## AI assistance
 
-A generative AI coding assistant was used only at the author's direction for code implementation and code-validation checks. It did not originate the research, determine the research questions or objectives, develop the methodology or analysis plan, make research decisions, interpret the findings, or draft or edit the manuscript.
+Claude (Anthropic) was used as a coding assistant to implement parts of the analysis and to translate the author's specified methods and validation requirements into executable code and software tests. The use of Claude to write or run code does not mean that it originated the research ideas, devised the validation questions or criteria, or independently established the validity of the findings.
 
-The author is responsible for the research, interpretation, code use, and final content. This record describes the actual division of work; any submission disclosure must also follow the target venue's current requirements.
+The reproduction package added in this change is a new implementation based on the manuscript's described methods and the existing v1.0.0 code. Its automated tests have only been exercised on synthetic data so far. It has not yet reproduced the seven-year results using the real county and Census inputs. Code execution, software tests, and research validation are distinct activities; passing software tests alone is not evidence that the paper's empirical claims have been reproduced.
 
-## Repository attribution audit
+No AI system made the author's research decisions or interpreted the findings on the author's behalf. The author is responsible for checking the code, validating the results, and approving all submitted material. Any venue-specific disclosure should identify Claude and describe this coding assistance in the format the venue requires.
 
-At the audited release commit:
+## Scope and limitations of this record
 
-- The repository had one branch, `main`.
-- The visible Git history contained two commits: an initial commit containing only `.gitignore`, followed by the release commit identified above.
-- The tracked text files were searched for AI-provider references and statements assigning research conception, methodology, analysis, or manuscript writing to an AI system. No such false attribution statement was found in the tracked text.
-- The manuscript Markdown in this release contains no AI-authorship claim. The release validation record says that no author fields were supplied and that the blinded files omit author names and acknowledgments.
-- The repository's DOCX and PDF files are binary artifacts. Their embedded document metadata was not independently inspected in this text-file audit; do not interpret the text scan as a forensic metadata clearance.
+This statement describes the division of intellectual and implementation work. It is not a claim that every file or binary artifact in the repository has been forensically inspected. The v4 manuscript, its source figures, the original v2/v3 rebuild folders, and embedded metadata in existing DOCX/PDF files still require the checks listed in the 17 December 2026 TRACE-HR audit.
 
-## Version and branch note
-
-The separate v4 LaTeX manuscript reviewed on 2026-12-12 is not part of the audited v1.0.0 repository release. Its data-and-code statement referred to branch `ieee-icad-2027-submission`; that branch was not present in the repository at audit time. The repository's only branch was `main`. The v4 source should reference the actual release location or be published to a deliberately created branch before submission.
-
-## Change-control note
-
-This record corrects and documents attribution without rewriting historical Git commits. The original commit history is preserved.
+Historical Git commits are preserved. This update corrects the current attribution record without rewriting the earlier history.
